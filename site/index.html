@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tysick</title>
+  <meta name="description" content="Root domain gateway for Greg Tysick's personal websites.">
+  <style>
+    :root {
+      --ink: #161616;
+      --muted: #5c625d;
+      --line: #cfd7d1;
+      --paper: #f7f4ed;
+      --accent: #1f6f5b;
+      --accent-dark: #124a3c;
+      --sky: #dce9ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(135deg, rgba(220, 233, 239, 0.95), rgba(247, 244, 237, 0.96)),
+        repeating-linear-gradient(90deg, rgba(22, 22, 22, 0.04) 0 1px, transparent 1px 72px);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      width: min(980px, calc(100% - 40px));
+      min-height: 100vh;
+      margin: 0 auto;
+      display: grid;
+      align-content: center;
+      gap: 36px;
+      padding: 48px 0;
+    }
+
+    .mark {
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      color: var(--accent-dark);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 740px;
+      font-size: clamp(3rem, 8vw, 7.5rem);
+      line-height: 0.9;
+      font-weight: 400;
+    }
+
+    p {
+      margin: 0;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1.2rem;
+      line-height: 1.65;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 720px;
+    }
+
+    a {
+      min-height: 118px;
+      padding: 22px;
+      display: grid;
+      align-content: space-between;
+      gap: 18px;
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.36);
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.62);
+      outline: none;
+    }
+
+    strong {
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-size: 1.05rem;
+    }
+
+    span {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: min(100% - 28px, 980px);
+        gap: 28px;
+      }
+
+      .links {
+        grid-template-columns: 1fr;
+      }
+
+      a {
+        min-height: 104px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark">Tysick</div>
+    <h1>Personal domain gateway.</h1>
+    <p>
+      This root domain keeps the personal Tysick web addresses organized while the
+      individual sites move into their permanent homes.
+    </p>
+    <section class="links" aria-label="Personal website links">
+      <a href="https://greg.tysick.com">
+        <strong>greg.tysick.com</strong>
+        <span>Accounting, financial operations, and professional positioning.</span>
+      </a>
+      <a href="https://gregtysick.com">
+        <strong>gregtysick.com</strong>
+        <span>Personal public website and business-card surface.</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

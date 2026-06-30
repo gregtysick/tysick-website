@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/beaufgfv/tysick.com/
+    - /bin/cp -R site/* $DEPLOYPATH
+
